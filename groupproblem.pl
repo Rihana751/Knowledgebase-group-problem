@@ -54,7 +54,7 @@ delivery_day(sugar, saturday).
 delivery_day(cooking_oil, saturday).
 delivery_day(maize_flour, saturday).
 delivery_day(soda,saturday).
-deliver_day(eggs,saturday).
+delivery_day(eggs,saturday).
 
 
 % 2. RULES TO HELP THE SHOPKEEPER
